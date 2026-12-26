@@ -1,7 +1,7 @@
 # coding-practice
 
 <!-- exercises:start -->
-## Exercises (12)
+## Exercises (18)
 
 - [Chunk an array](src/arrays/chunk.js) — arrays
 - [Reverse word order](src/strings/reverse-words.js) — strings
@@ -15,4 +15,10 @@
 - [Simple email check](src/validation/is-email.js) — validation
 - [Omit object keys](src/objects/omit.js) — objects
 - [Flatten nested arrays](src/arrays/flatten.js) — arrays
+- [Palindrome check](src/strings/is-palindrome.js) — strings
+- [Fibonacci number](src/math/fibonacci.js) — math
+- [Memoize a function](src/utils/memoize.js) — utils
+- [Add days to a date](src/dates/add-days.js) — dates
+- [Group items by key](src/arrays/group-by.js) — arrays
+- [Count vowels](src/strings/count-vowels.js) — strings
 <!-- exercises:end -->
