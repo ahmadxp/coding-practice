@@ -1,7 +1,7 @@
 # coding-practice
 
 <!-- exercises:start -->
-## Exercises (18)
+## Exercises (24)
 
 - [Chunk an array](src/arrays/chunk.js) — arrays
 - [Reverse word order](src/strings/reverse-words.js) — strings
@@ -21,4 +21,10 @@
 - [Add days to a date](src/dates/add-days.js) — dates
 - [Group items by key](src/arrays/group-by.js) — arrays
 - [Count vowels](src/strings/count-vowels.js) — strings
+- [Greatest common divisor](src/math/gcd.js) — math
+- [Invert an object](src/objects/invert-object.js) — objects
+- [Sleep helper](src/utils/sleep.js) — utils
+- [Rotate an array](src/arrays/rotate.js) — arrays
+- [Truncate text](src/strings/truncate.js) — strings
+- [Clamp a number](src/math/clamp.js) — math
 <!-- exercises:end -->
