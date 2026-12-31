@@ -1,7 +1,7 @@
 # coding-practice
 
 <!-- exercises:start -->
-## Exercises (24)
+## Exercises (30)
 
 - [Chunk an array](src/arrays/chunk.js) — arrays
 - [Reverse word order](src/strings/reverse-words.js) — strings
@@ -27,4 +27,10 @@
 - [Rotate an array](src/arrays/rotate.js) — arrays
 - [Truncate text](src/strings/truncate.js) — strings
 - [Clamp a number](src/math/clamp.js) — math
+- [Parse a query string](src/validation/parse-query.js) — validation
+- [Map object values](src/objects/map-values.js) — objects
+- [Zip two arrays](src/arrays/zip.js) — arrays
+- [Name initials](src/strings/initials.js) — strings
+- [Median of numbers](src/math/median.js) — math
+- [Retry an async task](src/utils/retry.js) — utils
 <!-- exercises:end -->
