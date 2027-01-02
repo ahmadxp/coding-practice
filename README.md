@@ -1,7 +1,7 @@
 # coding-practice
 
 <!-- exercises:start -->
-## Exercises (30)
+## Exercises (36)
 
 - [Chunk an array](src/arrays/chunk.js) — arrays
 - [Reverse word order](src/strings/reverse-words.js) — strings
@@ -33,4 +33,10 @@
 - [Name initials](src/strings/initials.js) — strings
 - [Median of numbers](src/math/median.js) — math
 - [Retry an async task](src/utils/retry.js) — utils
+- [Days between dates](src/dates/days-between.js) — dates
+- [Find duplicates](src/arrays/find-duplicates.js) — arrays
+- [Title case](src/strings/title-case.js) — strings
+- [Average of numbers](src/math/average.js) — math
+- [Count by key](src/objects/count-by.js) — objects
+- [Debounce a function](src/utils/debounce.js) — utils
 <!-- exercises:end -->
